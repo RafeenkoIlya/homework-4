@@ -225,7 +225,7 @@ footer {
     display: flex;
     flex-direction: column-reverse;
     align-items: flex-start;
-    gap: 20px;
+    gap: 60px;
   }
 
   .main-image {
@@ -235,7 +235,7 @@ footer {
 
   .text-wrapper {
     /* 📍 Максимальная ширина для блока с текстом */
-    max-width: 100%;
+    max-width: 560px;
   }
 
   .about-section {
@@ -275,6 +275,6 @@ footer {
   .about-section .wrapper,
   .info-wrapper {
     /* 📍 Отступ между изображением и блоком с текстом */
-    padding-bottom: 50px;
+    gap: 50px;
   }
 }
